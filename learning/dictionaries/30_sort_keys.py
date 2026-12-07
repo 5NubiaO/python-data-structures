@@ -5,3 +5,7 @@
 data = {"banana": 3, "apple": 5, "cherry": 1, "date": 4}
 
 print('key order:',{key: value for key,value in sorted(data.items())})
+
+#also sort by values
+sortedd = dict(sorted(data.items(), key=lambda item: item[1]))
+print(sortedd)
