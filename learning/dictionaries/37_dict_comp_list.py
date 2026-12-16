@@ -22,3 +22,12 @@ def remove_duplicates(items):
 
 print(remove_duplicates([1, 2, 2, 3, 1, 4]))
 '''
+data = {
+    grade: [
+        student.get('name')
+        for student in students
+        if student.get('grade') == grade
+    ]
+    for grade in {student.get('grade') for student in students}
+}
+print(data) 
