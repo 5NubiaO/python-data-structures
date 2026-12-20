@@ -17,16 +17,14 @@ students = [
 
 passed = []
 failed = []
-allgrades = []
 for student in students:
     grade = student.get('grade')
-    allgrades.append(grade)
     if grade>= 70:
         passed.append(student.get('name'))
     else:
         failed.append(student.get('name'))
   
-avarage = sum(allgrades)/len(allgrades)
+avarage = sum(student.get('grade') for student in students)/ len(students)
 highest = max(students, key= lambda student: student.get('grade'))
 print("This students passed:",passed)
 print('This students failed:',failed)
